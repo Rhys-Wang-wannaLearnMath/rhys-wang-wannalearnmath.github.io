@@ -16,7 +16,7 @@ venue_short: "Preprint"
 venue: 'Under review'
 #  at <i>The 32nd ACM International Conference on Architectural Support for Programming Languages and Operating Systems</i>
 paperurl: ''
-arxivurl: 'https://openreview.net/forum?id=kdFXpCH3Wv'
+arxivurl: 'https://arxiv.org/pdf/2611.40607'
 projecturl: ''
 doiurl: ''
 bibtexurl: ''
